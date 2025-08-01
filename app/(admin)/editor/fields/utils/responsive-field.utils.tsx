@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import { AutoField, FieldLabel } from "@measured/puck";
+import { FieldLabel, AutoField } from "@/components/admin-ui/overrides";
 
 export const ResponsiveField = ({ field, onChange, value, label }: any) => {
   const breakpoints = ["default", "md", "lg"];

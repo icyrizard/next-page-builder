@@ -1,7 +1,8 @@
 import React from "react";
 import { twMerge } from "tailwind-merge";
 import { Button } from "@/components/blocks/components/Button";
-import { AutoField, FieldLabel } from "@measured/puck";
+import { FieldLabel, AutoField } from "@/components/admin-ui/overrides";
+
 import {
   getDefaultSectionResolveData,
   getSectionResolveFields,

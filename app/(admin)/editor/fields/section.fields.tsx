@@ -1,6 +1,6 @@
-import { AutoField, FieldLabel } from "@measured/puck";
 import React from "react";
 import { layoutFields } from "@/app/(admin)/editor/fields/layout.fields";
+import { FieldLabel } from "@/components/admin-ui/overrides";
 
 export function getDefaultSectionResolveData() {
   return async ({ props }: any, { changed }: any) => {

@@ -11,7 +11,7 @@ import {
   textColorSelect,
 } from "@/app/(admin)/editor/fields/color-fields.fields";
 import { layoutFields } from "@/app/(admin)/editor/fields/layout.fields";
-import { FieldLabel } from "@measured/puck";
+import { FieldLabel } from "@/components/admin-ui/overrides";
 import classNames from "classnames";
 
 export const SectionOfferDetailsBlock = {

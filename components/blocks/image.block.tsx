@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";
-import { FieldLabel } from "@measured/puck";
+import { FieldLabel } from "@/components/admin-ui/overrides";
 import { ResponsiveField } from "@/app/(admin)/editor/fields/utils/responsive-field.utils";
 import { parseResponsiveTailwindValue } from "@/app/(admin)/editor/fields/utils/parse-responsive-value.utils";
 

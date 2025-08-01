@@ -1,5 +1,6 @@
+"use client";
 import React from "react";
-import { FieldLabel } from "@measured/puck";
+import { FieldLabel } from "@/components/admin-ui/overrides";
 import { EditorContent, useEditor as editorHook } from "@tiptap/react";
 import { StarterKit } from "@tiptap/starter-kit";
 import { HardBreak } from "@tiptap/extension-hard-break";

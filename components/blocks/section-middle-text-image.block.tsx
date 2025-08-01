@@ -1,5 +1,5 @@
 import React from "react";
-import { FieldLabel } from "@measured/puck";
+import { FieldLabel } from "@/components/admin-ui/overrides";
 import { twMerge } from "tailwind-merge";
 import {
   getDefaultSectionResolveData,
