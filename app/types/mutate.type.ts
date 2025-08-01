@@ -1,0 +1,1 @@
+export type UpdateMutate<T> = T & { id: string };
